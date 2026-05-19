@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "161339940149",
+    "project_id": "budu-45ab6",
+    "storage_bucket": "budu-45ab6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161339940149:android:4607f264df90f325b4007c",
+        "android_client_info": {
+          "package_name": "com.example.frs_tra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1bW5INW_N3ULOpbvvD1xMGiyUICiPePM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
